@@ -12,6 +12,10 @@ Replace **your_login_route_name** with the name of, obviously, your login route 
 
 # Configuring which URLs needs an authenticated user
 
+**Important**: always remember to include the BOS namespace on the top of your controller:
+
+`use BOS\UserBundle\Annotations\BOSUserFilter;`
+
 If you don't want some URL to be available to a guest, just add the following annotation:
 
 `@BOSUserFilter(loginRequired=true)`
