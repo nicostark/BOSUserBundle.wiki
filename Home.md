@@ -8,3 +8,4 @@ If you already installed the bundle, you can continue with the **configuration**
 
 After that, you can continue with **user management**:
 
+[Go to User Management](https://github.com/nicostark/BOSUserBundle/wiki/Managing-Users)
