@@ -2,7 +2,7 @@
 
 Suggestions or comments to nbullorini@microblet.com
 
-If you already installed the bundle, you can continue with the **configuration**:
+If you already installed the bundle, you can continue with **configuration**:
 
 [Go to Configuration](https://github.com/nicostark/BOSUserBundle/wiki/Configuration)
 
