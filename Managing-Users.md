@@ -52,4 +52,4 @@ This method will close the user session.
 
 `$this->get('bos_user')->updatePassword("username", "newPassword");`
 
-The updatePassword function will return true if everything was alright or throw an Exception if something went wrong.
+The updatePassword function will return true if everything was alright or throw an exception if something went wrong.
