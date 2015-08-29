@@ -1,1 +1,3 @@
-Welcome to the BOSUserBundle wiki!
+# BuddiesOfSymfony/UserBundle
+
+Check 
