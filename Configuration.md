@@ -8,7 +8,7 @@ Add the following to your parameters.yml:
 
 `    bos_login_name: your_login_route_name`
 
-Replace **your_login_route_name** with the name of, obviously, your login route name. This is where anyone will be redirected if they try to access the URLs that you configured with "**loginRequired=true**".
+Replace **your_login_route_name** with the name of, obviously, your login route name. This is where anyone will be redirected if they try to access the URLs that you configured with "**loginRequired=true**"(read below).
 
 # Configuring which URLs needs an authenticated user
 
