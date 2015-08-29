@@ -6,8 +6,9 @@ First of all, we need to add the bundle to our AppKernel.php:
 
 Now, open a terminal and run:
 
-app/console cache:clear -e prod
-app/console doctrine:schema:update --force
+`app/console cache:clear -e prod`
+
+`app/console doctrine:schema:update --force`
 
 This bundle requires a single parameter to work.
 Add the following to your parameters.yml:
