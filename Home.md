@@ -1,1 +1,1 @@
-Welcome to the BOSUserBundle wiki!
+# Welcome to the BOSUserBundle wiki!
