@@ -50,4 +50,6 @@ This method will close the user session.
 
 # Updating a user's password
 
-Currently developing, will be available tomorrow August 29.
+`$this->get('bos_user')->updatePassword("username", "newPassword");`
+
+The updatePassword function will return true if everything was alright or throw an Exception if something went wrong.
