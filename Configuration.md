@@ -1,7 +1,7 @@
 # Configuration
 
 _Take in account that you need a configured database connection on your parameters.yml for this to work._
-_This bundle has been tested with **pdo_mysql** but it should work with other engines as well.
+_This bundle has been tested with **pdo_mysql** but it should work with other engines as well._
 
 First of all, we need to add the bundle to our AppKernel.php:
 
