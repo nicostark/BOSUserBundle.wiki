@@ -28,3 +28,6 @@ Example:
     }
 
 If the user is not logged in, he'll be automatically redirected to **bos_login_name**.
+
+***
+Move to the "**Managing users**" section to learn how to create and manage users.
