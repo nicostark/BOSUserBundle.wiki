@@ -2,13 +2,13 @@
 
 Inside a controller, you can do:
 
-$id = `$this->get('bos_user')->create("username", "password");`
+$user = new BOSUser();
+$user->setUsername("foo");
+$user->setPassword("foo_password");
+$user->setEmail("foo@foo.com");
+$user = `$this->get('bos_user')->create($user);`
 
-If the user is successfully created it will return the user id. Otherwise, it will throw an exception, so remember to try catch.
-
-If you want to use both a username and an e-mail address:
-
-$id = `$this->get('bos_user')->create("username", "password", "youremail@yourdomain.com");`
+If the user is successfully created it will return the user object. Otherwise, it will throw an exception, so remember to try catch.
 
 # Logging in a user
 
@@ -19,7 +19,7 @@ Don't worry about anything else, the bundle itself will handle the user session.
 
 # Get logged-in user data
 
-On its current version (1.0), the bundle saves only the following data of a user:
+On its current version (1.0), the bundle, by default, saves only the following data of a user:
 
 - username
 - email
@@ -33,6 +33,10 @@ This will return a user object with two available functions:
 `$username = $x->getUsername()`
 
 `$email = $x->getEmail();`
+
+# Adding more attributes/properties to the User:
+
+Will add this in the next few days.
 
 # Additional useful methods
 
