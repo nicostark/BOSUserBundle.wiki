@@ -56,7 +56,7 @@ That way the person will not be redirected to the login page.
 
 This are the basics of BOSUser. Without any further configuration, a user will have only the attributes **username** and **email**.
 
-If you'd like to customize your user's attributes/properties, [to_do](follow this guide).
+If you'd like to customize your user's attributes/properties, [follow this guide](https://github.com/nicostark/BOSUserBundle/wiki/Configuration/).
 
 ***
 Move to the "**Managing users**" section to learn how to create and manage users.
