@@ -13,39 +13,44 @@ Now, open a terminal and run:
 
 `app/console doctrine:schema:update --force`
 
-This bundle requires a single parameter to work.
-Add the following to your parameters.yml:
+This bundle requires two parameters to work.
+This is how parameters should look in config.yml:
 
-`    #BOSUser`
+    #BOSUser
+    bos_user:
+        bos_login_name: your_login_route_name
+        bos_default_behaviour: redirect
 
-`    #This is the name of the URL you want to redirect the user when he's not logged in`
+Replace **your_login_route_name** with the name of, obviously, your login route name.
+This is where anyone will be redirected if they try to access any forbidden URL.
+The **bos_default_behaviour** is recommended to be on _redirect_.
+This is, every URL that it's not specifically marked with the annotation "loginRequired=false" will require authentication (more on this below).
 
-`    bos_login_name: your_login_route_name`
+_If you would like to reverse this behaviour, change "bos_default_behaviour" to "none"._
+_That way every url will be public unless you mark loginRequired=true._
 
-Replace **your_login_route_name** with the name of, obviously, your login route name. This is where anyone will be redirected if they try to access the URLs that you configured with "**loginRequired=true**"(read below).
-
-# Configuring which URLs needs an authenticated user
+# Configuring which URLs are public (or do not require an authenticated user).
 
 **Important**: always remember to include the BOS namespace on the top of your controller:
 
 `use BOS\UserBundle\Annotations\BOSUserFilter;`
 
-If you don't want some URL to be available to a guest, just add the following annotation:
+If you want a URL to be public to an unauthenticated person, just add the following annotation on the function:
 
 `@BOSUserFilter(loginRequired=true)`
 
 Example:
 
     /**
-     * @BOSUserFilter(loginRequired=true)
-     * @Route("/users/coolthings")
+     * @BOSUserFilter(loginRequired=false)
+     * @Route("/users/publicstuff")
      */
-    public function coolThingsAction()
+    public function publicStuffAction()
     {
     	return $this->render("MyBundle:Testing:example.html.twig");
     }
 
-If the user is not logged in, he'll be automatically redirected to **bos_login_name**.
+That way the person will not be redirected to the login page.
 
 ***
 Move to the "**Managing users**" section to learn how to create and manage users.
