@@ -10,7 +10,7 @@ Inside a controller you can do:
     $user->setUsername("foo");
     $user->setPassword("foo_password");
     $user->setEmail("foo@foo.com");
-    $user = `$this->get('bos_user')->create($user);`
+    $user = $this->get('bos_user')->create($user);
 
 If the user is successfully created it will return the user object. Otherwise, it will throw an exception, so remember to try catch.
 
