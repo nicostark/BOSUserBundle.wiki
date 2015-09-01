@@ -1,6 +1,10 @@
 # Create a new user
 
-Inside a controller, you can do:
+Always remember to add 
+
+`use BOS\UserBundle\Entity\BOSUser;`
+
+Inside a controller you can do:
 
 $user = new BOSUser();
 $user->setUsername("foo");
