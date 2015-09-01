@@ -52,5 +52,12 @@ Example:
 
 That way the person will not be redirected to the login page.
 
+# Important
+
+This is the basic use of BOSUser.
+You need to take in account that, without any further configuration, a user will have only the attributes "username" and "email".
+
+If you'd like to customize your user's attributes/properties, follow this guide.
+
 ***
 Move to the "**Managing users**" section to learn how to create and manage users.
