@@ -59,4 +59,4 @@ This are the basics of BOSUser. Without any further configuration, a user will h
 If you'd like to customize your user's attributes/properties, [follow this guide](https://github.com/nicostark/BOSUserBundle/wiki/Configuration/).
 
 ***
-Move to the "**Managing users**" section to learn how to create and manage users.
+Move to the [Managing Users](https://github.com/nicostark/BOSUserBundle/wiki/Managing-Users) section to learn how to create and manage users.
