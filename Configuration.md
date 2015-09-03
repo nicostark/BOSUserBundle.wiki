@@ -37,7 +37,7 @@ _That way every url will be public unless you mark loginRequired=true._
 
 If you want a URL to be public to an unauthenticated person, just add the following annotation on the function:
 
-`@BOSUserFilter(loginRequired=true)`
+`@BOSUserFilter(loginRequired=false)`
 
 Example:
 
