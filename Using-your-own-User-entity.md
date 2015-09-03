@@ -9,7 +9,7 @@ You can add any attributes except for the following:
 * password
 * salt
 
-Let's say that your new entity is **CoolUser**, under your AppBundle.
+Lets say that your new entity is **CoolUser**, under your AppBundle.
 You need to add the following parameter to your config.yml
 
     bos_user:
