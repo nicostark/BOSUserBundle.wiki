@@ -23,4 +23,4 @@ Note that the syntax is the same as if you were doing a getRepository. It's: [BU
 **Do not confuse your bundle name with the bundle namespace**
 
 The next step is to run app/console cache:clear (or cache:clear -e prod if you're on production environment).<br/>
-**Once you've developed and configured the new entity, use the bundle as if you were using our standard BOSUser entity.** This means you can use the create, updatePassword and other functions that our service provides.
+**Once you've developed and configured the new entity, use the bundle as if you were using our standard BOSUser entity.**<br/>This means you can use the create, updatePassword and other functions that our service provides.
