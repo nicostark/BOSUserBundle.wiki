@@ -61,3 +61,8 @@ This method will close the user session.
 `$this->get('bos_user')->updatePassword("username", "newPassword");`
 
 The updatePassword function will return true if everything was alright or throw an exception if something went wrong.
+
+# Updating a user's data
+
+You can simply do this by doing a findOneBy, updating the attributes, and peristing the entity,
+But we will add a new feature to do this easily in the next few days.
