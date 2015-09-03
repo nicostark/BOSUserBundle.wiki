@@ -64,5 +64,5 @@ The updatePassword function will return true if everything was alright or throw 
 
 # Updating a user's data
 
-You can simply do this by doing a findOneBy, updating the attributes, and peristing the entity,
-But we will add a new feature to do this easily in the next few days.
+You can simply do this by doing a findOneBy, updating the attributes, and persisting the entity.
+Anyways, i find this very complex so we will find a new feature to do this easily in the next few days.
