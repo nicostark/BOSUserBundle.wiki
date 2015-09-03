@@ -23,7 +23,7 @@ Don't worry about anything else, the bundle itself will handle the user session.
 
 # Get logged-in user data
 
-On its current version (1.0), the bundle, by default, saves only the following data of a user:
+With the default configuration, the user will have only the following attributes:
 
 - username
 - email
