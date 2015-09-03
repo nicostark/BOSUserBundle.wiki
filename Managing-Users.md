@@ -38,9 +38,9 @@ This will return a user object with two available functions:
 
 `$email = $x->getEmail();`
 
-# Adding more attributes/properties to the User:
+# Adding more attributes to the User:
 
-Will add this in the next few days.
+If you'd like to customize the user entity, move to the [Using your own User entity](https://github.com/nicostark/BOSUserBundle/wiki/Using-your-own-User-entity) section.
 
 # Additional useful methods
 
