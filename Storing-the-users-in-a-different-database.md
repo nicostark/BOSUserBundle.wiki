@@ -1,8 +1,8 @@
 #How to store the users in a different database
 
-_This option is recommended to experienced programmers._ <br />
-BOSUserBundle can store its users in a different database. 
-Only two steps are needed.
+**THIS IS NOT NEEDED FOR THE BUNDLE TO RUN, AND IT'S ONLY INTENDED FOR EXPERIENCED PROGRAMMERS IN SPECIAL SITUATIONS.**
+
+Only two steps are needed for this to work.
 # Step 1 - Configuration
 
 Here's an example of the configuration needed in the doctrine section of your config.yml (or config_dev.yml):
