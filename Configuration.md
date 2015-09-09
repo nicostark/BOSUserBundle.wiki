@@ -14,7 +14,7 @@ Now, open a terminal and run:
 `app/console doctrine:schema:update --force`
 
 This bundle requires two parameters to work.
-This is how parameters should look in config.yml:
+This is how parameters should look in config.yml (or your config_dev.yml):
 
     #BOSUser
     bos_user:
